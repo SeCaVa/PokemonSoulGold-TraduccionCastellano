@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.992**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.993**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,12 +49,18 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `5214343F` |
-   | SHA-1 | `0ad5e81ff5360d72f4a0475ee8e50dfda8a6fbde` |
+   | CRC32 | `7EAAED7A` |
+   | SHA-1 | `5d5d3341e3c1c5f28327253f97a9350f050672c4` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
 ## Cambios
+
+**30-nov-2026 (v0.993)**
+- Al final del juego sale «FIN» en vez de «THE END».
+- Ficha del Pokémon: 23 descripciones cortas de habilidades que se cortaban en la página de Rasgos ya caben enteras; la de Cabeza Roca dice ya «Evita el daño de retroceso».
+- Ficha de un Huevo: el texto de «va a tardar mucho» ya no se sale.
+- Vitaminas Máx: las seis descripciones con la misma frase.
 
 **25-nov-2026 (v0.992)**
 - Tienda del Salón Arcade de Ciudad Trigal: las vitaminas Máx vuelven a costar su precio. Solo la Chansey de tu cuarto las regala, junto con los Caramelos Raros.
