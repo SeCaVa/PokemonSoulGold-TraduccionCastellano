@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.993**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.994**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,12 +49,53 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `7EAAED7A` |
-   | SHA-1 | `5d5d3341e3c1c5f28327253f97a9350f050672c4` |
+   | CRC32 | `9C3974C1` |
+   | SHA-1 | `227e7f4a597da58cea7b0ff4913441b74c46948c` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
+## Aleatorizador (opcional)
+
+La v0.994 incluye un **aleatorizador integrado**, para jugar a SoulGold con el mundo mezclado. Es totalmente opcional: si no lo
+activas, el juego es el de siempre.
+
+**Cómo se activa.** En Pueblo Primavera, junto a la casa de tu personaje, hay un **Slowking**. Habla con él antes de salir del pueblo:
+te pregunta «¿Cómo quieres que sea tu viaje?» y puedes elegir entre cuatro modos.
+
+| Modo | Qué hace |
+|---|---|
+| **Como siempre** | No cambia nada. |
+| **Sorpresa suave** | Cambian de especie los Pokémon salvajes, los regalos y los iniciales, pero cada uno conserva su etapa (lo que evoluciona sigue evolucionando y lo ya evolucionado, también). Los legendarios se quedan donde están. |
+| **Sorpresa total** | Se mezcla todo lo de la lista de abajo, sin respetar etapas: los legendarios pueden salir desde el principio y cualquier especie puede aparecer en cualquier sitio. |
+| **A mi manera** | Eliges tú, línea por línea, qué se mezcla y qué no. |
+
+En **A mi manera** (y también al elegir Suave o Total, que abren la lista ya marcada) ves una lista con **Sí/No** por línea: con A cambias
+la línea y, al acabar, eliges **Listo**. Con **Mejor no** (o con B) vuelves atrás sin fijar nada.
+
+**Qué se puede mezclar** (cada línea es independiente):
+
+- Pokémon salvajes (hierba, cuevas y agua), los **nueve iniciales**, regalos y huevos, Pokémon estáticos (incluidos los legendarios) e intercambios con entrenadores.
+- Equipos de los **entrenadores** y, por separado, de los **líderes de Gimnasio, el Alto Mando y los campeones**. Si un rival cambia de especie, usa los movimientos de su nivel.
+- **Objetos del suelo**, **objetos ocultos** y **tiendas** (venden otros objetos, a sus precios de siempre).
+- **Habilidades**, **movimientos** que aprenden las especies (también en el recordador de movimientos), **tipos** (cada tipo cambia por otro; la eficacia, no) y **estadísticas base** (cada especie reparte de otra forma ataque, defensa, velocidad y especiales; los PS no cambian).
+- **MT**: cada MT enseña otro movimiento y su nombre y su descripción son los del movimiento nuevo («MT17 Premonición»). Las MO no cambian.
+- **IV al azar** en los Pokémon de los rivales.
+- **Sin etapas**: cualquier especie puede salir en cualquier sitio. Los legendarios se intercambian con los que no lo son.
+
+**Cosas que conviene saber**
+
+- **La semilla se fija al salir de Pueblo Primavera** o al recibir el inicial (lo primero). A partir de ahí **no hay vuelta atrás**: Slowking solo te enseña un resumen de lo elegido, y la lista pasa a ser de solo lectura.
+- Para jugar con el aleatorizador, **empieza partida nueva**.
+- Con **Como siempre** (o si no hablas con Slowking), el juego es idéntico a la v0.993.
+- Algunas misiones que piden una especie concreta aceptan también la especie que la sustituye, para que ninguna quede imposible.
+- Límites conocidos: la lista no tiene páginas con izquierda/derecha y algún detalle suelto puede seguir mostrando el tipo de siempre.
+- Está pensado para jugar de la forma normal. Si algo te rompe la partida, [cuéntamelo con el formulario de fallos](../../issues/new?template=fallo.yml) con el modo que elegiste y una captura.
+
 ## Cambios
+
+**3-dic-2026 (v0.994)**
+- **Aleatorizador opcional** con Slowking en Pueblo Primavera: cuatro modos (Como siempre, Sorpresa suave, Sorpresa total y A mi manera) y una lista de 17 opciones (salvajes, iniciales, regalos, estáticos, intercambios, entrenadores, líderes, objetos del suelo y ocultos, tiendas, habilidades, movimientos, MT, tipos, IV, estadísticas y sin etapas). Más detalles en la sección «Aleatorizador».
+- Con el aleatorizador, las MT enseñan otro movimiento y su nombre y descripción se actualizan en la tienda, la Mochila y los mensajes. 30 descripciones de movimientos, demasiado largas para el cuadro de la Mochila, tienen una versión corta propia.
 
 **30-nov-2026 (v0.993)**
 - Al final del juego sale «FIN» en vez de «THE END».
