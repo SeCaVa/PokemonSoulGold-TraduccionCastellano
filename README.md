@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.994**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.995**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,14 +49,14 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `9C3974C1` |
+   | CRC32 | `4D3629BF` |
    | SHA-1 | `227e7f4a597da58cea7b0ff4913441b74c46948c` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
 ## Aleatorizador (opcional)
 
-La v0.994 incluye un **aleatorizador integrado**, para jugar a SoulGold con el mundo mezclado. Es totalmente opcional: si no lo
+Desde la v0.994 el juego incluye un **aleatorizador integrado**, para jugar a SoulGold con el mundo mezclado. Es totalmente opcional: si no lo
 activas, el juego es el de siempre.
 
 **Cómo se activa.** En Pueblo Primavera, junto a la casa de tu personaje, hay un **Slowking**. Habla con él antes de salir del pueblo:
@@ -92,6 +92,10 @@ la línea y, al acabar, eliges **Listo**. Con **Mejor no** (o con B) vuelves atr
 - Está pensado para jugar de la forma normal. Si algo te rompe la partida, [cuéntamelo con el formulario de fallos](../../issues/new?template=fallo.yml) con el modo que elegiste y una captura.
 
 ## Cambios
+
+**6-dic-2026 (v0.995)**
+- Pinball de Spinarak del Casino: el cartel «GAME OVER» es ahora «FIN DE PARTIDA» y el «WIN!» es «¡GANAS!», con el mismo estilo del resto de rótulos del casino.
+- Tragaperras del Casino: el rótulo «JACKPOT» pasa a «¡BOTE!».
 
 **3-dic-2026 (v0.994)**
 - **Aleatorizador opcional** con Slowking en Pueblo Primavera: cuatro modos (Como siempre, Sorpresa suave, Sorpresa total y A mi manera) y una lista de 17 opciones (salvajes, iniciales, regalos, estáticos, intercambios, entrenadores, líderes, objetos del suelo y ocultos, tiendas, habilidades, movimientos, MT, tipos, IV, estadísticas y sin etapas). Más detalles en la sección «Aleatorizador».
