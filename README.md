@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.995**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.996**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,8 +49,8 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `4D3629BF` |
-   | SHA-1 | `227e7f4a597da58cea7b0ff4913441b74c46948c` |
+   | CRC32 | `B29E42C1` |
+   | SHA-1 | `43c650213ee1aabcfd52a550edb24e6333188285` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
@@ -92,6 +92,12 @@ la línea y, al acabar, eliges **Listo**. Con **Mejor no** (o con B) vuelves atr
 - Está pensado para jugar de la forma normal. Si algo te rompe la partida, [cuéntamelo con el formulario de fallos](../../issues/new?template=fallo.yml) con el modo que elegiste y una captura.
 
 ## Cambios
+
+**8-dic-2026 (v0.996)**
+- **Slowking, nuevas opciones del aleatorizador**: Evoluciones barajadas, Rutas por tipo, Puertas aleatorias, Semilla (se teclea dígito a dígito y Slowking la repite) y Megas de entrenadores. Con todo desactivado, el juego es idéntico al de la v0.995.
+- **Modo Nuzlocke**: tope de nivel, primer encuentro por zona, shinies siempre capturables, caídos a la última caja (Caja 21), vidas de 1 a 99 o una vida por jefe, y fin del Nuzlocke con reinicio al quedarse sin vidas.
+- **Menú rápido (START + R)**: PC, Curar equipo, Objetos, Dinero máximo y ajustes del Nuzlocke.
+- Las partidas de la v0.994 y la v0.995 siguen valiendo.
 
 **6-dic-2026 (v0.995)**
 - Pinball de Spinarak del Casino: el cartel «GAME OVER» es ahora «FIN DE PARTIDA» y el «WIN!» es «¡GANAS!», con el mismo estilo del resto de rótulos del casino.
