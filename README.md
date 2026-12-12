@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.996**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.997**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,8 +49,8 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `B29E42C1` |
-   | SHA-1 | `43c650213ee1aabcfd52a550edb24e6333188285` |
+   | CRC32 | `C3FC003B` |
+   | SHA-1 | `b789511ec697dfeb6ae9fa145c93343f361e2de6` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
@@ -92,6 +92,14 @@ la línea y, al acabar, eliges **Listo**. Con **Mejor no** (o con B) vuelves atr
 - Está pensado para jugar de la forma normal. Si algo te rompe la partida, [cuéntamelo con el formulario de fallos](../../issues/new?template=fallo.yml) con el modo que elegiste y una captura.
 
 ## Cambios
+
+**12-dic-2026 (v0.997)**
+- Saltos de línea repartidos de nuevo en unos 300 diálogos para que se lean mejor (menos cajas casi vacías y menos nombres de lugar partidos en dos líneas).
+- Llamadas del PokéNav de cinco Entrenadores: las líneas ya caben en la caja.
+- «Campo Eléctrico», «Campo de Hierba», «Campo de Niebla», «Campo Psíquico», «Bofetón Lodo» y «Velo Sagrado» se escriben igual en todo el juego.
+- Recuperadas frases del inglés que se habían perdido: el «¡Fantástico!» del premio por tu valentía y la despedida de Azul.
+- Retoques: «hechos unos pinceles», «las Poké Balls», «encendió el PC».
+- Las partidas de la v0.996 siguen valiendo.
 
 **8-dic-2026 (v0.996)**
 - **Slowking, nuevas opciones del aleatorizador**: Evoluciones barajadas, Rutas por tipo, Puertas aleatorias, Semilla (se teclea dígito a dígito y Slowking la repite) y Megas de entrenadores. Con todo desactivado, el juego es idéntico al de la v0.995.
