@@ -8,7 +8,7 @@ al estilo de Oro HeartGold y Plata SoulSilver sobre Pokémon Esmeralda.
 
 ## Estado
 
-Versión de prueba (**v0.997**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
+Versión de prueba (**v0.998**), en desarrollo, sobre la versión **1.2.1** del hack. Revisado en emulador: pantalla de inicio, intro, elección de
 personaje, teclado de nombres, menú, Mochila, Opciones, Ficha de Entrenador, datos del Pokémon, equipo,
 Guía, guardar y textos de combate.
 
@@ -49,8 +49,8 @@ oficiales.
    | Dato | Valor |
    |---|---|
    | Tamaño | 32 MB |
-   | CRC32 | `C3FC003B` |
-   | SHA-1 | `b789511ec697dfeb6ae9fa145c93343f361e2de6` |
+   | CRC32 | `BB596230` |
+   | SHA-1 | `28e205f57bfa930779a610eb7d5c4133f59d9644` |
 
 Empieza partida nueva. No cargues estados guardados de la versión en inglés.
 
@@ -92,6 +92,14 @@ la línea y, al acabar, eliges **Listo**. Con **Mejor no** (o con B) vuelves atr
 - Está pensado para jugar de la forma normal. Si algo te rompe la partida, [cuéntamelo con el formulario de fallos](../../issues/new?template=fallo.yml) con el modo que elegiste y una captura.
 
 ## Cambios
+
+**15-dic-2026 (v0.998)**
+- Llamadas del PokéNav: nueve llamadas más (con el lugar o el Pokémon que dice el Entrenador) ya caben en la caja del teléfono sin cortarse por la derecha.
+- Nombres de lugar enteros en una línea: «Lago de la Furia», «Centros Pokémon de Johto» y «Ciudad Trigal».
+- «Pantalla de Luz» se escribe igual en el rótulo que en la lista de movimientos y «Gyarados rojo» igual que en el resto del juego.
+- Unos 20 diálogos más con los saltos de línea repartidos para que se lean mejor.
+- La letra «N» de las fuentes del juego es más gruesa para que no se confunda con la «M» en las pantallas de datos.
+- Las partidas de la v0.997 siguen valiendo.
 
 **12-dic-2026 (v0.997)**
 - Saltos de línea repartidos de nuevo en unos 300 diálogos para que se lean mejor (menos cajas casi vacías y menos nombres de lugar partidos en dos líneas).
